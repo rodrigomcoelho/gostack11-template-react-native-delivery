@@ -1,7 +1,7 @@
 import React from 'react';
 
 import '@testing-library/jest-native';
-import { render, wait, act, fireEvent } from '@testing-library/react-native';
+import { render, waitFor, act, fireEvent } from '@testing-library/react-native';
 import AxiosMock from 'axios-mock-adapter';
 import api from '../../services/api';
 
@@ -76,7 +76,7 @@ describe('Orders', () => {
 
     const { getByText, getByTestId } = render(<FoodDetails />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 
@@ -125,7 +125,7 @@ describe('Orders', () => {
 
     const { getByText, getByTestId } = render(<FoodDetails />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 
@@ -180,7 +180,7 @@ describe('Orders', () => {
 
     const { getByText, getByTestId } = render(<FoodDetails />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 
@@ -253,7 +253,7 @@ describe('Orders', () => {
 
     const { getByText, getByTestId } = render(<FoodDetails />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 
@@ -318,7 +318,7 @@ describe('Orders', () => {
 
     const { getByText, getByTestId } = render(<FoodDetails />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 
@@ -374,7 +374,7 @@ describe('Orders', () => {
 
     const { getByText, getByTestId } = render(<FoodDetails />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 

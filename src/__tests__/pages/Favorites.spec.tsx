@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { render, wait } from '@testing-library/react-native';
+import { render, waitFor } from '@testing-library/react-native';
 import AxiosMock from 'axios-mock-adapter';
 import api from '../../services/api';
 
@@ -71,7 +71,7 @@ describe('Favorites', () => {
 
     const { getByText } = render(<Favorites />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 

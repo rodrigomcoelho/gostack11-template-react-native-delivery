@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { render, fireEvent, act, wait } from '@testing-library/react-native';
+import { render, fireEvent, act, waitFor } from '@testing-library/react-native';
 import AxiosMock from 'axios-mock-adapter';
 import api from '../../services/api';
 
@@ -88,7 +88,7 @@ describe('Dashboard', () => {
 
     const { getByText } = render(<Dashboard />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 
@@ -237,7 +237,7 @@ describe('Dashboard', () => {
 
     const { getByText, queryByText, getByTestId } = render(<Dashboard />);
 
-    await wait(() => expect(getByText('Massas')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Massas')).toBeTruthy(), {
       timeout: 200,
     });
 
@@ -404,7 +404,7 @@ describe('Dashboard', () => {
       <Dashboard />,
     );
 
-    await wait(() => expect(getByText('Massas')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Massas')).toBeTruthy(), {
       timeout: 200,
     });
 
@@ -509,7 +509,7 @@ describe('Dashboard', () => {
 
     const { getByText, getByTestId } = render(<Dashboard />);
 
-    await wait(() => expect(getByText('Ao molho')).toBeTruthy(), {
+    await waitFor(() => expect(getByText('Ao molho')).toBeTruthy(), {
       timeout: 200,
     });
 

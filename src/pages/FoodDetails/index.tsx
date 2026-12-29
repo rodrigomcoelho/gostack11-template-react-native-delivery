@@ -119,7 +119,7 @@ const FoodDetails: React.FC = () => {
   const toggleFavorite = useCallback(() => {
     // Toggle if food is favorite or not
     if (!isFavorite) {
-      delete food.extras;
+      delete (food as Partial<Food>).extras;
 
       api.post('/favorites', food).then(() => {
         setIsFavorite(true);
